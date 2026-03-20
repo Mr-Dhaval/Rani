@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<title>Happy Birthday Rani 🎂</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- SOUNDS -->
+<audio id="successSound" src="success.mp3"></audio>
+<audio id="wrongSound" src="wrong.mp3"></audio>
+<audio id="photoMusic" src="music.mp3" loop></audio>
+
+<!-- STAGE 1 : PUZZLE -->
+<div id="stage1" class="stage">
+  <h2>Emoji Puzzle 💖</h2>
+  <div id="grid"></div>
+</div>
+
+<!-- STAGE 2 : PHOTOS -->
+<div id="stage2" class="stage hidden">
+  <h2>तुम मेरी दुनिया हो 💕</h2>
+  <img id="photo" src="">
+  <button onclick="nextPhoto()">Next ➡️</button>
+</div>
+
+<!-- STAGE 3 : VIDEO -->
+<div id="stage3" class="stage hidden">
+  <video controls width="90%">
+    <source src="video.mp4" type="video/mp4">
+  </video>
+  <button onclick="nextStage(4)">Next ❤️</button>
+</div>
+
+<!-- STAGE 4 : MESSAGE -->
+<div id="stage4" class="stage hidden">
+  <p class="msg">
+रानी, मैं शब्दों में सब कुछ नहीं कह सकता,  
+पर इतना जान लो कि तुम मेरी ज़िंदगी की सबसे प्यारी वजह हो ❤️  
+
+31 दिसंबर सिर्फ साल का आख़िरी दिन नहीं,  
+मेरे लिए सबसे खास दिन है 🎂  
+
+मैं वादा करता हूँ,  
+तुम्हें कभी अकेला महसूस नहीं होने दूँगा,  
+हर हाल में तुम्हारा साथ निभाऊँगा 💕  
+
+Happy Birthday My Love 💖  
+<br><br>
+Always Yours  
+<br><br>
+<b>— Ashish Kumar Shrivastav</b>
+  </p>
+
+  <div class="love-box">
+    <h3>एक सवाल दिल से 🥺</h3>
+    <p>क्या तुम मुझसे प्यार करती हो?</p>
+    <button onclick="loveYes()">💖 हाँ</button>
+    <button onclick="loveNo()">😅 नहीं</button>
+    <p id="loveResult"></p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
